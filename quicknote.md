@@ -174,7 +174,7 @@
   - 分布和上个一样，不太行
   - quantile看还不错
   - fixed的效果也不错
-
+****
 - new order replenish
   - 分布一般
   - quantile看是有一定预测力
