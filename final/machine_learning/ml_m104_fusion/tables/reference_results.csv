@@ -1,0 +1,29 @@
+Source,Scope,Experiment,Buy_Improve,Sell_Improve,Spread_Improve
+Method2 ML execute,Validation,Execute ML1 Ridge FutureImprove Ranker FixedQ80,0.0313333333332934,0.0213611111111049,0.0526944444444423
+Method2 ML execute,Validation,Execute ML1 Ridge FutureImprove Ranker ProgressQ,0.0341111111110876,0.0259444444444625,0.0600555555555568
+Method2 ML execute,Validation,Execute ML1 Ridge FutureImprove Ranker RollingQ85,0.0289999999999963,0.0250000000000056,0.0539999999999996
+Method2 ML execute,Validation,Execute ML2 HistGB FutureImprove Ranker FixedQ80,0.0221944444444659,0.0103888888888548,0.0325833333333336
+Method2 ML execute,Validation,Execute ML2 HistGB FutureImprove Ranker ProgressQ,0.0273333333333027,0.0159999999999911,0.0433333333333333
+Method2 ML execute,Validation,Execute ML2 HistGB FutureImprove Ranker RollingQ85,0.0232777777777926,0.0135000000000502,0.0367777777777777
+Method2 ML execute,Validation,Execute ML3 RandomForest FutureImprove Ranker FixedQ80,0.0200277777777841,0.0156666666666467,0.0356944444444442
+Method2 ML execute,Validation,Execute ML3 RandomForest FutureImprove Ranker ProgressQ,0.0251111111111299,0.0166944444444538,0.0418055555555565
+Method2 ML execute,Validation,Execute ML3 RandomForest FutureImprove Ranker RollingQ85,0.0206666666666137,0.0153055555555852,0.0359722222222223
+Method2 ML execute,Validation,Execute ML4 XGBoost FutureImprove Ranker FixedQ80,0.0218333333332907,0.0230277777777416,0.0448611111111117
+Method2 ML execute,Validation,Execute ML4 XGBoost FutureImprove Ranker ProgressQ,0.0248611111111074,0.0213611111110765,0.0462222222222224
+Method2 ML execute,Validation,Execute ML4 XGBoost FutureImprove Ranker RollingQ85,0.0228333333333239,0.021305555555557,0.0441388888888887
+Method2 ML execute,Full,Execute ML1 Ridge FutureImprove Ranker FixedQ80,0.0366388888889162,0.0252962962962897,0.0619351851851838
+Method2 ML execute,Full,Execute ML1 Ridge FutureImprove Ranker ProgressQ,0.0398703703703802,0.0313703703703538,0.0712407407407417
+Method2 ML execute,Full,Execute ML1 Ridge FutureImprove Ranker RollingQ85,0.0399629629629316,0.0278148148148034,0.0677777777777768
+Method2 ML execute,Full,Execute ML2 HistGB FutureImprove Ranker FixedQ80,0.0420000000000015,0.0300185185185171,0.0720185185185182
+Method2 ML execute,Full,Execute ML2 HistGB FutureImprove Ranker ProgressQ,0.0501759259259131,0.0316018518518035,0.0817777777777782
+Method2 ML execute,Full,Execute ML2 HistGB FutureImprove Ranker RollingQ85,0.045842592592578,0.0318055555555645,0.0776481481481478
+Method2 ML execute,Full,Execute ML3 RandomForest FutureImprove Ranker FixedQ80,0.0354351851851788,0.0293425925925703,0.0647777777777779
+Method2 ML execute,Full,Execute ML3 RandomForest FutureImprove Ranker ProgressQ,0.0454814814814881,0.0334537037036568,0.078935185185186
+Method2 ML execute,Full,Execute ML3 RandomForest FutureImprove Ranker RollingQ85,0.0448055555555413,0.0305925925925976,0.0753981481481479
+Method2 ML execute,Full,Execute ML4 XGBoost FutureImprove Ranker FixedQ80,0.0341851851852084,0.0258611111111122,0.0600462962962964
+Method2 ML execute,Full,Execute ML4 XGBoost FutureImprove Ranker ProgressQ,0.0360370370370333,0.0275370370370353,0.0635740740740752
+Method2 ML execute,Full,Execute ML4 XGBoost FutureImprove Ranker RollingQ85,0.0340185185185362,0.0253148148148056,0.0593333333333331
+Handcrafted final branch,Validation,M9 TrainIC PredictiveUrgency Rescue,0.0207499999999924,0.0224722222222055,0.0432222222222203
+Handcrafted final branch,Validation,M10.4 Context-Aware Conflict Fusion,0.0207499999999924,0.0229444444444197,0.0436944444444426
+Handcrafted final branch,Full,M9 TrainIC PredictiveUrgency Rescue,0.0322777777777503,0.0243148148148009,0.0565925925925922
+Handcrafted final branch,Full,M10.4 Context-Aware Conflict Fusion,0.0324999999999704,0.0244166666666671,0.0569166666666662

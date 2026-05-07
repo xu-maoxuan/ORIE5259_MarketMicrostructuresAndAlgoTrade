@@ -1,0 +1,6 @@
+Family,BestValidationExperiment,ValidationSpreadImprove,FullSpreadImprove
+M10.4 Percentile,M10.4 Percentile ProgressQ,0.03952777777777619,0.03802777777777809
+Fusion M10.4 + ML1 Ridge FutureImprove Ranker,Fusion M10.4 + ML1 Ridge FutureImprove Ranker RollingQ85,0.05230555555555518,0.061259259259258826
+Fusion M10.4 + ML2 HistGB FutureImprove Ranker,Fusion M10.4 + ML2 HistGB FutureImprove Ranker ProgressQ,0.0470555555555551,0.07357407407407396
+Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker ProgressQ,0.04522222222222153,0.07155555555555539
+Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker ProgressQ,0.049638888888887664,0.05968518518518543

@@ -1,0 +1,5 @@
+Method,BestValidationExecuteExperiment,ValidationSpreadImprove,FullSpreadImprove
+ML1 Ridge NegativeRegret Ranker,Execute ML1 Ridge NegativeRegret Ranker RollingQ85,0.03719444444444331,0.050638888888888324
+ML2 HistGB NegativeRegret Ranker,Execute ML2 HistGB NegativeRegret Ranker RollingQ85,0.03058333333333317,0.06009259259259288
+ML3 RandomForest NegativeRegret Ranker,Execute ML3 RandomForest NegativeRegret Ranker FixedQ80,0.018944444444444583,0.05578703703703668
+ML4 XGBoost NegativeRegret Ranker,Execute ML4 XGBoost NegativeRegret Ranker FixedQ80,0.024083333333333054,0.036407407407406986

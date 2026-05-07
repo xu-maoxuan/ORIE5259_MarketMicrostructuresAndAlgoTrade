@@ -1,0 +1,9 @@
+Side,Asset,NTrades,TriggerCount,FallbackCount,TriggerRate,FallbackRate
+BUY,AMZN,90,90,0,1.0,0.0
+SELL,AMZN,90,90,0,1.0,0.0
+BUY,GOOG,90,90,0,1.0,0.0
+SELL,GOOG,90,90,0,1.0,0.0
+BUY,INTC,90,90,0,1.0,0.0
+SELL,INTC,90,90,0,1.0,0.0
+BUY,MSFT,90,90,0,1.0,0.0
+SELL,MSFT,90,90,0,1.0,0.0

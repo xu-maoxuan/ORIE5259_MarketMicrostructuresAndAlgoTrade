@@ -1,0 +1,9 @@
+Asset,Side,Score,Target,ValidationSpearmanIC,N
+AMZN,BUY,DecisionContext_BUYScore,BuyAdverseMoveToMinuteEnd,0.13903739901680667,46797
+AMZN,SELL,DecisionContext_SELLScore,SellAdverseMoveToMinuteEnd,0.10844176776364602,46797
+GOOG,BUY,DecisionContext_BUYScore,BuyAdverseMoveToMinuteEnd,-0.0016979220615095602,27982
+GOOG,SELL,DecisionContext_SELLScore,SellAdverseMoveToMinuteEnd,0.016580852037124817,27982
+INTC,BUY,DecisionContext_BUYScore,BuyAdverseMoveToMinuteEnd,0.2983873621636376,114504
+INTC,SELL,DecisionContext_SELLScore,SellAdverseMoveToMinuteEnd,0.21668665310337543,114504
+MSFT,BUY,DecisionContext_BUYScore,BuyAdverseMoveToMinuteEnd,0.1435467296169757,113433
+MSFT,SELL,DecisionContext_SELLScore,SellAdverseMoveToMinuteEnd,0.12988666524059617,113433

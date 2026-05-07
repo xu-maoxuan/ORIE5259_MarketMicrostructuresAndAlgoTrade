@@ -1,0 +1,5 @@
+Method,BestValidationExecuteExperiment,ValidationSpreadImprove,FullSpreadImprove
+ML1 Ridge FutureImprove Ranker,Execute ML1 Ridge FutureImprove Ranker ProgressQ,0.0600555555555568,0.07124074074074173
+ML2 HistGB FutureImprove Ranker,Execute ML2 HistGB FutureImprove Ranker ProgressQ,0.04333333333333331,0.08177777777777821
+ML3 RandomForest FutureImprove Ranker,Execute ML3 RandomForest FutureImprove Ranker ProgressQ,0.04180555555555658,0.07893518518518608
+ML4 XGBoost FutureImprove Ranker,Execute ML4 XGBoost FutureImprove Ranker ProgressQ,0.04622222222222247,0.06357407407407525

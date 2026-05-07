@@ -1,0 +1,36 @@
+name,family,buy_signal_col,buy_threshold_col,buy_op,sell_signal_col,sell_threshold_col,sell_op
+SpreadCompression 30s Q80,spread,SpreadCompression_30s,SpreadCompression_30s_Q80,>=,SpreadCompression_30s,SpreadCompression_30s_Q80,>=
+SpreadCompression 30s Q85,spread,SpreadCompression_30s,SpreadCompression_30s_Q85,>=,SpreadCompression_30s,SpreadCompression_30s_Q85,>=
+SpreadCompression 30s Q90,spread,SpreadCompression_30s,SpreadCompression_30s_Q90,>=,SpreadCompression_30s,SpreadCompression_30s_Q90,>=
+SpreadCompression 30s Q95,spread,SpreadCompression_30s,SpreadCompression_30s_Q95,>=,SpreadCompression_30s,SpreadCompression_30s_Q95,>=
+SpreadCompression 30s Fixed005,spread,SpreadCompression_30s,SpreadCompression_30s_Fixed005,>=,SpreadCompression_30s,SpreadCompression_30s_Fixed005,>=
+SpreadCompression 60s Q80,spread,SpreadCompression_60s,SpreadCompression_60s_Q80,>=,SpreadCompression_60s,SpreadCompression_60s_Q80,>=
+SpreadCompression 60s Q85,spread,SpreadCompression_60s,SpreadCompression_60s_Q85,>=,SpreadCompression_60s,SpreadCompression_60s_Q85,>=
+SpreadCompression 60s Q90,spread,SpreadCompression_60s,SpreadCompression_60s_Q90,>=,SpreadCompression_60s,SpreadCompression_60s_Q90,>=
+SpreadCompression 60s Q95,spread,SpreadCompression_60s,SpreadCompression_60s_Q95,>=,SpreadCompression_60s,SpreadCompression_60s_Q95,>=
+SpreadCompression 60s Fixed005,spread,SpreadCompression_60s,SpreadCompression_60s_Fixed005,>=,SpreadCompression_60s,SpreadCompression_60s_Fixed005,>=
+SpreadCompression 120s Q80,spread,SpreadCompression_120s,SpreadCompression_120s_Q80,>=,SpreadCompression_120s,SpreadCompression_120s_Q80,>=
+SpreadCompression 120s Q85,spread,SpreadCompression_120s,SpreadCompression_120s_Q85,>=,SpreadCompression_120s,SpreadCompression_120s_Q85,>=
+SpreadCompression 120s Q90,spread,SpreadCompression_120s,SpreadCompression_120s_Q90,>=,SpreadCompression_120s,SpreadCompression_120s_Q90,>=
+SpreadCompression 120s Q95,spread,SpreadCompression_120s,SpreadCompression_120s_Q95,>=,SpreadCompression_120s,SpreadCompression_120s_Q95,>=
+SpreadCompression 120s Fixed005,spread,SpreadCompression_120s,SpreadCompression_120s_Fixed005,>=,SpreadCompression_120s,SpreadCompression_120s_Fixed005,>=
+MPQ Soft Q90,fairprice,MPQSoft_BuySignal,MPQSoft_BuyQ90,>=,MPQSoft_SellSignal,MPQSoft_SellQ10,<=
+MPQ Strict Fixed010,fairprice,MPQStrict_BuySignal,MicropriceEdge_1_BuyFixedThreshold,>=,MPQStrict_SellSignal,MicropriceEdge_1_SellFixedThreshold,<=
+Microprice Edge Q90,fairprice,MicropriceEdge_1,MicropriceEdge_1_BuyQ90,>=,MicropriceEdge_1,MicropriceEdge_1_SellQ10,<=
+QueuePressure Q90,imbalance,QueuePressure_30s,QueuePressure_30s_BuyQ90,>=,QueuePressure_30s,QueuePressure_30s_SellQ10,<=
+BookSlope Q90,imbalance,BookSlopeImbalance_5,BookSlopeImbalance_5_BuyQ90,>=,BookSlopeImbalance_5,BookSlopeImbalance_5_SellQ10,<=
+OBI1 Q90,imbalance,OBI_1,OBI_1_BuyQ90,>=,OBI_1,OBI_1_SellQ10,<=
+OBI5 Q90,imbalance,OBI_5,OBI_5_BuyQ90,>=,OBI_5,OBI_5_SellQ10,<=
+WDI5 Q90,imbalance,WeightedDepthImbalance_5,WeightedDepthImbalance_5_BuyQ90,>=,WeightedDepthImbalance_5,WeightedDepthImbalance_5_SellQ10,<=
+CancelDepletion Q90,orderflow,CancelDepletionPressure_30s,CancelDepletionPressure_30s_BuyQ90,>=,CancelDepletionPressure_30s,CancelDepletionPressure_30s_SellQ10,<=
+NewOrderReplenish Q90,orderflow,NewOrderReplenishmentPressure_30s,NewOrderReplenishmentPressure_30s_BuyQ90,>=,NewOrderReplenishmentPressure_30s,NewOrderReplenishmentPressure_30s_SellQ10,<=
+ExecutionPressure Q90,orderflow,ExecutionPressure_30s,ExecutionPressure_30s_BuyQ90,>=,ExecutionPressure_30s,ExecutionPressure_30s_SellQ10,<=
+PassiveFlow Q90,orderflow,PassiveFlowPressure_30s,PassiveFlowPressure_30s_BuyQ90,>=,PassiveFlowPressure_30s,PassiveFlowPressure_30s_SellQ10,<=
+BestSoFar Q80,opportunity,BuyBestSoFarEdge,BuyBestSoFarEdge_Q80,>=,SellBestSoFarEdge,SellBestSoFarEdge_Q80,>=
+BestSoFar Q90,opportunity,BuyBestSoFarEdge,BuyBestSoFarEdge_Q90,>=,SellBestSoFarEdge,SellBestSoFarEdge_Q90,>=
+RollingQuoteEdge Q80,opportunity,BuyRollingAskEdge_60s,BuyRollingAskEdge_60s_Q80,>=,SellRollingBidEdge_60s,SellRollingBidEdge_60s_Q80,>=
+RollingQuoteEdge Q90,opportunity,BuyRollingAskEdge_60s,BuyRollingAskEdge_60s_Q90,>=,SellRollingBidEdge_60s,SellRollingBidEdge_60s_Q90,>=
+EventCalm Q90,calmness,EventCalmScore,EventCalmScore_Q90,>=,EventCalmScore,EventCalmScore_Q90,>=
+QuoteAge Q90,calmness,QuoteAgeTicks,QuoteAgeTicks_Q90,>=,QuoteAgeTicks,QuoteAgeTicks_Q90,>=
+ResearchRank Q75,fusion,ResearchRankFusion_BuyScore,ResearchRankFusion_BuyQ75,>=,ResearchRankFusion_SellScore,ResearchRankFusion_SellQ75,>=
+ResearchRank Q85,fusion,ResearchRankFusion_BuyScore,ResearchRankFusion_BuyQ85,>=,ResearchRankFusion_SellScore,ResearchRankFusion_SellQ85,>=

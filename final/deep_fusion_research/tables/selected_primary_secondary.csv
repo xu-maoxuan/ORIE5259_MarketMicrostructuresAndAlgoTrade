@@ -1,0 +1,9 @@
+Asset,Side,Primary,PrimaryFamily,Secondary,SecondaryFamily
+AMZN,BUY,SpreadCompression 60s Q95,spread,BookSlope Q90,imbalance
+AMZN,SELL,SpreadCompression 30s Q90,spread,BookSlope Q90,imbalance
+GOOG,BUY,SpreadCompression 30s Q95,spread,RollingQuoteEdge Q80,opportunity
+GOOG,SELL,SpreadCompression 120s Q90,spread,MPQ Soft Q90,fairprice
+INTC,BUY,WDI5 Q90,imbalance,MPQ Soft Q90,fairprice
+INTC,SELL,MPQ Soft Q90,fairprice,OBI1 Q90,imbalance
+MSFT,BUY,WDI5 Q90,imbalance,MPQ Strict Fixed010,fairprice
+MSFT,SELL,MPQ Soft Q90,fairprice,ResearchRank Q85,fusion

@@ -1,0 +1,201 @@
+Asset,Method,Prefix,Side,Trigger,Bucket,Quantile,Threshold,Rows
+AMZN,M10.4 Percentile,M104,BUY,FixedQ80,all,0.8,0.8002271648734645,128541
+AMZN,M10.4 Percentile,M104,BUY,ProgressQ,early,0.9,0.8687189301468015,46281
+AMZN,M10.4 Percentile,M104,BUY,ProgressQ,middle,0.8,0.7955827323577691,40962
+AMZN,M10.4 Percentile,M104,BUY,ProgressQ,late,0.65,0.6762433775993651,41298
+AMZN,M10.4 Percentile,M104,BUY,RollingQ85,rolling_30min,0.85,0.8002271648734645,128541
+AMZN,M10.4 Percentile,M104,SELL,FixedQ80,all,0.8,0.8011840580048389,128541
+AMZN,M10.4 Percentile,M104,SELL,ProgressQ,early,0.9,0.8709672400245836,46281
+AMZN,M10.4 Percentile,M104,SELL,ProgressQ,middle,0.8,0.8106518542721778,40962
+AMZN,M10.4 Percentile,M104,SELL,ProgressQ,late,0.65,0.6628546533790775,41298
+AMZN,M10.4 Percentile,M104,SELL,RollingQ85,rolling_30min,0.85,0.8011840580048389,128541
+AMZN,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,FixedQ80,all,0.8,0.7516317750756567,128541
+AMZN,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,early,0.9,0.82901175500424,46281
+AMZN,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,middle,0.8,0.7424401552811943,40962
+AMZN,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,late,0.65,0.6362995075501201,41298
+AMZN,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,RollingQ85,rolling_30min,0.85,0.7516317750756567,128541
+AMZN,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,FixedQ80,all,0.8,0.7599676367851502,128541
+AMZN,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,early,0.9,0.8382306034650423,46281
+AMZN,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,middle,0.8,0.7838269501559814,40962
+AMZN,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,late,0.65,0.617167868617795,41298
+AMZN,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,RollingQ85,rolling_30min,0.85,0.7599676367851502,128541
+AMZN,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,FixedQ80,all,0.8,0.7267525536599218,128541
+AMZN,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,early,0.9,0.8020787141845793,46281
+AMZN,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,middle,0.8,0.7108665717553154,40962
+AMZN,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,late,0.65,0.6366723457885033,41298
+AMZN,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,RollingQ85,rolling_30min,0.85,0.7267525536599218,128541
+AMZN,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,FixedQ80,all,0.8,0.7381185769521009,128541
+AMZN,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,early,0.9,0.8341540831330081,46281
+AMZN,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,middle,0.8,0.7645358290350939,40962
+AMZN,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,late,0.65,0.6078099594681853,41298
+AMZN,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,RollingQ85,rolling_30min,0.85,0.7381185769521009,128541
+AMZN,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,FixedQ80,all,0.8,0.7352829058432718,128541
+AMZN,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,early,0.9,0.804136423397982,46281
+AMZN,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,middle,0.8,0.7187286546704943,40962
+AMZN,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,late,0.65,0.6313783150901269,41298
+AMZN,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,RollingQ85,rolling_30min,0.85,0.7352829058432718,128541
+AMZN,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,FixedQ80,all,0.8,0.7427007725161622,128541
+AMZN,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,early,0.9,0.8347842322683034,46281
+AMZN,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,middle,0.8,0.7657673427155538,40962
+AMZN,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,late,0.65,0.6179351335371593,41298
+AMZN,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,RollingQ85,rolling_30min,0.85,0.7427007725161622,128541
+AMZN,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,FixedQ80,all,0.8,0.7427007725161621,128541
+AMZN,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,early,0.9,0.8269112578865887,46281
+AMZN,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,middle,0.8,0.731987459254246,40962
+AMZN,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,late,0.65,0.6356104278012463,41298
+AMZN,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,RollingQ85,rolling_30min,0.85,0.7427007725161621,128541
+AMZN,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,FixedQ80,all,0.8,0.7555176947433114,128541
+AMZN,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,early,0.9,0.8353521444519647,46281
+AMZN,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,middle,0.8,0.7829011755004239,40962
+AMZN,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,late,0.65,0.6205296364584063,41298
+AMZN,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,RollingQ85,rolling_30min,0.85,0.7555176947433114,128541
+GOOG,M10.4 Percentile,M104,BUY,FixedQ80,all,0.8,0.8002247939388893,72066
+GOOG,M10.4 Percentile,M104,BUY,ProgressQ,early,0.9,0.8814281353204008,28334
+GOOG,M10.4 Percentile,M104,BUY,ProgressQ,middle,0.8,0.8193045264063498,22815
+GOOG,M10.4 Percentile,M104,BUY,ProgressQ,late,0.65,0.6636971664862765,20917
+GOOG,M10.4 Percentile,M104,BUY,RollingQ85,rolling_30min,0.85,0.8002247939388893,72066
+GOOG,M10.4 Percentile,M104,SELL,FixedQ80,all,0.8,0.8009879832375878,72066
+GOOG,M10.4 Percentile,M104,SELL,ProgressQ,early,0.9,0.9161185579885105,28334
+GOOG,M10.4 Percentile,M104,SELL,ProgressQ,middle,0.8,0.7853356645297366,22815
+GOOG,M10.4 Percentile,M104,SELL,ProgressQ,late,0.65,0.6180029417478422,20917
+GOOG,M10.4 Percentile,M104,SELL,RollingQ85,rolling_30min,0.85,0.8009879832375878,72066
+GOOG,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,FixedQ80,all,0.8,0.72812421946549,72066
+GOOG,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,early,0.9,0.7837086837066023,28334
+GOOG,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,middle,0.8,0.7499084172841562,22815
+GOOG,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,late,0.65,0.6542558210529237,20917
+GOOG,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,RollingQ85,rolling_30min,0.85,0.72812421946549,72066
+GOOG,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,FixedQ80,all,0.8,0.7415702272916493,72066
+GOOG,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,early,0.9,0.8786855105042599,28334
+GOOG,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,middle,0.8,0.7284364332695029,22815
+GOOG,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,late,0.65,0.5529209335886548,20917
+GOOG,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,RollingQ85,rolling_30min,0.85,0.7415702272916493,72066
+GOOG,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,FixedQ80,all,0.8,0.7229622845724752,72066
+GOOG,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,early,0.9,0.8081827768989538,28334
+GOOG,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,middle,0.8,0.7408000999084173,22815
+GOOG,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,late,0.65,0.6358920989093331,20917
+GOOG,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,RollingQ85,rolling_30min,0.85,0.7229622845724752,72066
+GOOG,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,FixedQ80,all,0.8,0.7336746870923876,72066
+GOOG,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,early,0.9,0.8708010712402522,28334
+GOOG,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,middle,0.8,0.7171967363250353,22815
+GOOG,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,late,0.65,0.5649182693641939,20917
+GOOG,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,RollingQ85,rolling_30min,0.85,0.7336746870923876,72066
+GOOG,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,FixedQ80,all,0.8,0.7179113590319984,72066
+GOOG,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,early,0.9,0.8017928010434879,28334
+GOOG,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,middle,0.8,0.7277745400049955,22815
+GOOG,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,late,0.65,0.6345294591069297,20917
+GOOG,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,RollingQ85,rolling_30min,0.85,0.7179113590319984,72066
+GOOG,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,FixedQ80,all,0.8,0.7324050176227348,72066
+GOOG,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,early,0.9,0.8649363083839814,28334
+GOOG,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,middle,0.8,0.7212832681153387,22815
+GOOG,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,late,0.65,0.5533302805761385,20917
+GOOG,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,RollingQ85,rolling_30min,0.85,0.7324050176227348,72066
+GOOG,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,FixedQ80,all,0.8,0.7232536841228874,72066
+GOOG,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,early,0.9,0.781235256570366,28334
+GOOG,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,middle,0.8,0.7492159964477008,22815
+GOOG,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,late,0.65,0.6498723392445813,20917
+GOOG,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,RollingQ85,rolling_30min,0.85,0.7232536841228874,72066
+GOOG,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,FixedQ80,all,0.8,0.749285377293037,72066
+GOOG,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,early,0.9,0.890272805483862,28334
+GOOG,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,middle,0.8,0.719454389032276,22815
+GOOG,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,late,0.65,0.5488899064746204,20917
+GOOG,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,RollingQ85,rolling_30min,0.85,0.749285377293037,72066
+INTC,M10.4 Percentile,M104,BUY,FixedQ80,all,0.8,0.8031586204279381,316214
+INTC,M10.4 Percentile,M104,BUY,ProgressQ,early,0.9,0.9009215278260925,115149
+INTC,M10.4 Percentile,M104,BUY,ProgressQ,middle,0.8,0.8087054969103202,106402
+INTC,M10.4 Percentile,M104,BUY,ProgressQ,late,0.65,0.6578677730903755,94663
+INTC,M10.4 Percentile,M104,BUY,RollingQ85,rolling_30min,0.85,0.8031586204279381,316214
+INTC,M10.4 Percentile,M104,SELL,FixedQ80,all,0.8,0.8007615096105801,316214
+INTC,M10.4 Percentile,M104,SELL,ProgressQ,early,0.9,0.8944227643304851,115149
+INTC,M10.4 Percentile,M104,SELL,ProgressQ,middle,0.8,0.7849367833176266,106402
+INTC,M10.4 Percentile,M104,SELL,ProgressQ,late,0.65,0.6488390773337044,94663
+INTC,M10.4 Percentile,M104,SELL,RollingQ85,rolling_30min,0.85,0.8007615096105801,316214
+INTC,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,FixedQ80,all,0.8,0.7747395750978767,316214
+INTC,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,early,0.9,0.8907663797301827,115149
+INTC,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,middle,0.8,0.7756987356663525,106402
+INTC,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,late,0.65,0.6278257762148418,94663
+INTC,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,RollingQ85,rolling_30min,0.85,0.7747395750978767,316214
+INTC,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,FixedQ80,all,0.8,0.7858418665840222,316214
+INTC,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,early,0.9,0.8944942349168601,115149
+INTC,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,middle,0.8,0.7644418020707496,106402
+INTC,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,late,0.65,0.6321703023901535,94663
+INTC,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,RollingQ85,rolling_30min,0.85,0.7858418665840222,316214
+INTC,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,FixedQ80,all,0.8,0.7639810381577034,316214
+INTC,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,early,0.9,0.8787988514107534,115149
+INTC,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,middle,0.8,0.7501312402360427,106402
+INTC,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,late,0.65,0.6055266370242938,94663
+INTC,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,RollingQ85,rolling_30min,0.85,0.7639810381577034,316214
+INTC,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,FixedQ80,all,0.8,0.762491540539002,316214
+INTC,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,early,0.9,0.8774832866350004,115149
+INTC,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,middle,0.8,0.7607079382949522,106402
+INTC,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,late,0.65,0.6144446482445433,94663
+INTC,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,RollingQ85,rolling_30min,0.85,0.762491540539002,316214
+INTC,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,FixedQ80,all,0.8,0.7581748436185621,316214
+INTC,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,early,0.9,0.8678632192123056,115149
+INTC,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,middle,0.8,0.739994117907493,106402
+INTC,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,late,0.65,0.6043797871062002,94663
+INTC,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,RollingQ85,rolling_30min,0.85,0.7581748436185621,316214
+INTC,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,FixedQ80,all,0.8,0.7698346689267395,316214
+INTC,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,early,0.9,0.8763653728171428,115149
+INTC,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,middle,0.8,0.7689918852422726,106402
+INTC,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,late,0.65,0.6137436988874623,94663
+INTC,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,RollingQ85,rolling_30min,0.85,0.7698346689267395,316214
+INTC,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,FixedQ80,all,0.8,0.7854870435844081,316214
+INTC,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,early,0.9,0.890295496088092,115149
+INTC,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,middle,0.8,0.7831879676421664,106402
+INTC,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,late,0.65,0.620677768852739,94663
+INTC,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,RollingQ85,rolling_30min,0.85,0.7854870435844081,316214
+INTC,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,FixedQ80,all,0.8,0.7926135465222919,316214
+INTC,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,early,0.9,0.8867048897265776,115149
+INTC,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,middle,0.8,0.7867390438121024,106402
+INTC,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,late,0.65,0.6410617493216619,94663
+INTC,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,RollingQ85,rolling_30min,0.85,0.7926135465222919,316214
+MSFT,M10.4 Percentile,M104,BUY,FixedQ80,all,0.8,0.8092347693277413,329992
+MSFT,M10.4 Percentile,M104,BUY,ProgressQ,early,0.9,0.873630269824723,118254
+MSFT,M10.4 Percentile,M104,BUY,ProgressQ,middle,0.8,0.7877857645033819,107225
+MSFT,M10.4 Percentile,M104,BUY,ProgressQ,late,0.65,0.6628827365511891,104513
+MSFT,M10.4 Percentile,M104,BUY,RollingQ85,rolling_30min,0.85,0.8092347693277413,329992
+MSFT,M10.4 Percentile,M104,SELL,FixedQ80,all,0.8,0.8008678998278747,329992
+MSFT,M10.4 Percentile,M104,SELL,ProgressQ,early,0.9,0.8632512303328566,118254
+MSFT,M10.4 Percentile,M104,SELL,ProgressQ,middle,0.8,0.8097378118257412,107225
+MSFT,M10.4 Percentile,M104,SELL,ProgressQ,late,0.65,0.6503824335135397,104513
+MSFT,M10.4 Percentile,M104,SELL,RollingQ85,rolling_30min,0.85,0.8008678998278747,329992
+MSFT,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,FixedQ80,all,0.8,0.7797098111469369,329992
+MSFT,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,early,0.9,0.8602620669591989,118254
+MSFT,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,middle,0.8,0.7674170888991247,107225
+MSFT,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,ProgressQ,late,0.65,0.6664085796019298,104513
+MSFT,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,BUY,RollingQ85,rolling_30min,0.85,0.7797098111469369,329992
+MSFT,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,FixedQ80,all,0.8,0.7793810152973406,329992
+MSFT,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,early,0.9,0.8889545807171083,118254
+MSFT,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,middle,0.8,0.7796949623021164,107225
+MSFT,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,ProgressQ,late,0.65,0.5974872118111955,104513
+MSFT,Fusion M10.4 + ML1 Ridge FutureImprove Ranker,FusionM104_ML1_Ridge,SELL,RollingQ85,rolling_30min,0.85,0.7793810152973406,329992
+MSFT,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,FixedQ80,all,0.8,0.7543046498096924,329992
+MSFT,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,early,0.9,0.8581677737642124,118254
+MSFT,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,middle,0.8,0.7419907149264224,107225
+MSFT,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,ProgressQ,late,0.65,0.6506294091977988,104513
+MSFT,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,BUY,RollingQ85,rolling_30min,0.85,0.7543046498096924,329992
+MSFT,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,FixedQ80,all,0.8,0.7582729278285534,329992
+MSFT,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,early,0.9,0.8610314795510194,118254
+MSFT,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,middle,0.8,0.7737793643482267,107225
+MSFT,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,ProgressQ,late,0.65,0.5932731702586732,104513
+MSFT,Fusion M10.4 + ML2 HistGB FutureImprove Ranker,FusionM104_ML2_HistGB,SELL,RollingQ85,rolling_30min,0.85,0.7582729278285534,329992
+MSFT,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,FixedQ80,all,0.8,0.7574680598317535,329992
+MSFT,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,early,0.9,0.8635830565589468,118254
+MSFT,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,middle,0.8,0.7356451065480375,107225
+MSFT,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,ProgressQ,late,0.65,0.6443580450435162,104513
+MSFT,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,BUY,RollingQ85,rolling_30min,0.85,0.7574680598317535,329992
+MSFT,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,FixedQ80,all,0.8,0.7587547576910956,329992
+MSFT,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,early,0.9,0.8580329220102305,118254
+MSFT,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,middle,0.8,0.7771961138451842,107225
+MSFT,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,ProgressQ,late,0.65,0.6232438968217412,104513
+MSFT,Fusion M10.4 + ML3 RandomForest FutureImprove Ranker,FusionM104_ML3_RandomForest,SELL,RollingQ85,rolling_30min,0.85,0.7587547576910956,329992
+MSFT,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,FixedQ80,all,0.8,0.7786416034328105,329992
+MSFT,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,early,0.9,0.863572450241218,118254
+MSFT,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,middle,0.8,0.774226344881088,107225
+MSFT,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,ProgressQ,late,0.65,0.6720414434289316,104513
+MSFT,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,BUY,RollingQ85,rolling_30min,0.85,0.7786416034328105,329992
+MSFT,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,FixedQ80,all,0.8,0.7913025164246406,329992
+MSFT,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,early,0.9,0.8836759679022522,118254
+MSFT,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,middle,0.8,0.8073347232660186,107225
+MSFT,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,ProgressQ,late,0.65,0.6029070401706708,104513
+MSFT,Fusion M10.4 + ML4 XGBoost FutureImprove Ranker,FusionM104_ML4_XGBoost,SELL,RollingQ85,rolling_30min,0.85,0.7913025164246406,329992
